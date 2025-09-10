@@ -1,0 +1,8 @@
+# Ignore the Python cache and other unnecessary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+qr/*

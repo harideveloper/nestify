@@ -1,0 +1,12 @@
+streamlit==1.39
+pandas
+numpy
+qrcode[pil] 
+pillow
+streamlit_authenticator
+folium
+streamlit_folium
+pytesseract
+opencv-python
+pdf2image
+pyheif
